@@ -1,6 +1,6 @@
-# Restaurant Tandem - Rouen
+# Restaurant Le mojo - Rouen
 
-Site web moderne pour le restaurant Tandem à Rouen, offrant une expérience culinaire augmentée par l'IA.
+Site web moderne pour le restaurant Le mojo à Rouen, offrant une expérience culinaire augmentée par l'IA.
 
 ## 🚀 Technologies
 
@@ -76,8 +76,8 @@ Le site utilise un système de thème avec deux variantes :
 
 ## 🤝 Contribution
 
-Ce projet est développé pour le Restaurant Tandem à Rouen.
+Ce projet est développé pour le Restaurant Le mojo à Rouen.
 
 ## 📝 License
 
-Tous droits réservés - Restaurant Tandem © 2026
+Tous droits réservés - Restaurant Le mojo © 2026

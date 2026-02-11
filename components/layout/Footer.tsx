@@ -9,7 +9,7 @@ export function Footer() {
                     <div className="col-span-1 md:col-span-1">
                         <div className="flex items-center gap-2 mb-6">
                             <span className="material-symbols-outlined text-primary text-2xl">restaurant_menu</span>
-                            <span className="text-xl font-bold tracking-widest text-white uppercase">Tandem</span>
+                            <span className="text-xl font-bold tracking-widest text-white uppercase">Le mojo</span>
                         </div>
                         <p className="text-white/50 text-sm leading-relaxed">
                             Bistronomie moderne et vins d'auteurs. L'alliance de la tradition et de l'innovation au service du goût.
@@ -33,15 +33,15 @@ export function Footer() {
                         <ul className="space-y-3">
                             <li className="flex items-start gap-3 text-white/60 text-sm">
                                 <span className="material-symbols-outlined text-base mt-0.5">location_on</span>
-                                <span>11 Rue Damiette, <br />76000 Rouen</span>
+                                <span>28 Rue des Bons Enfants, <br />76000 Rouen, France</span>
                             </li>
                             <li className="flex items-center gap-3 text-white/60 text-sm">
                                 <span className="material-symbols-outlined text-base">call</span>
-                                <span>+33 2 35 00 00 00</span>
+                                <a href="tel:+33235885955" className="hover:text-primary transition-colors">+33 2 35 88 59 55</a>
                             </li>
                             <li className="flex items-center gap-3 text-white/60 text-sm">
                                 <span className="material-symbols-outlined text-base">mail</span>
-                                <span>bonjour@tandem-rouen.fr</span>
+                                <a href="mailto:contact@lemojo-rouen.fr" className="hover:text-primary transition-colors">contact@lemojo-rouen.fr</a>
                             </li>
                         </ul>
                     </div>
@@ -50,16 +50,20 @@ export function Footer() {
                     <div>
                         <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-6">Horaires</h4>
                         <ul className="space-y-2 text-sm text-white/60">
-                            <li className="flex justify-between"><span>Lun - Mar</span> <span>Fermé</span></li>
-                            <li className="flex justify-between"><span>Mer - Sam</span> <span>12h - 14h / 19h - 22h</span></li>
-                            <li className="flex justify-between"><span>Dimanche</span> <span>12h - 15h</span></li>
+                            <li className="flex justify-between gap-4"><span>Lundi</span> <span className="text-right">Fermé</span></li>
+                            <li className="flex justify-between gap-4"><span>Mardi</span> <span className="text-right">12h-14h / 19h-21h</span></li>
+                            <li className="flex justify-between gap-4"><span>Mercredi</span> <span className="text-right">Fermé</span></li>
+                            <li className="flex justify-between gap-4"><span>Jeudi</span> <span className="text-right">12h-14h / 19h-21h</span></li>
+                            <li className="flex justify-between gap-4"><span>Vendredi</span> <span className="text-right">12h-14h / 19h-21h30</span></li>
+                            <li className="flex justify-between gap-4"><span>Samedi</span> <span className="text-right">12h-14h / 19h-21h30</span></li>
+                            <li className="flex justify-between gap-4"><span>Dimanche</span> <span className="text-right">Fermé</span></li>
                         </ul>
                     </div>
                 </div>
 
                 {/* Bottom */}
                 <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-                    <p className="text-white/30 text-xs">© 2026 Tandem Rouen. Tous droits réservés.</p>
+                    <p className="text-white/30 text-xs">© 2026 Le mojo Rouen. Tous droits réservés.</p>
                     <div className="flex gap-4">
                         <Link className="text-white/40 hover:text-white transition-colors" href="#">Instagram</Link>
                         <Link className="text-white/40 hover:text-white transition-colors" href="#">Facebook</Link>

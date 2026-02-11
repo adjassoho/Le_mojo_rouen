@@ -24,7 +24,7 @@ export default function ReservationPage() {
                         <ScrollReveal animation="fade">
                             <div className="flex flex-col gap-3">
                             <p className="text-white text-4xl lg:text-5xl font-black leading-tight tracking-tight font-display">Votre Table vous attend</p>
-                            <p className="text-secondary-text text-lg font-normal leading-normal font-sans">Réservez votre expérience culinaire chez Tandem.</p>
+                            <p className="text-secondary-text text-lg font-normal leading-normal font-sans">Réservez votre expérience culinaire chez Le mojo.</p>
                         </div>
 
                         {/* Step 1 */}
